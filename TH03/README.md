@@ -54,14 +54,11 @@ DuongTaskApp/
 
 ## Minh chứng kết quả
 
-- Giao diện danh sách công việc.
-- Giao diện thêm công việc.
-- Giao diện chỉnh sửa công việc.
-- Thông báo khi nhập dữ liệu trùng.
-- Kết quả dữ liệu vẫn tồn tại sau khi mở lại ứng dụng.
+- Giao diện danh sách công việc:
+<img width="337" height="232" alt="image" src="https://github.com/user-attachments/assets/68b58ff7-e188-4e9c-9af1-65d2d9035ed5" />
 
-## Tác giả
-Nguyễn Đức Dưỡng
+- Giao diện thêm công việc:
+<img width="342" height="235" alt="image" src="https://github.com/user-attachments/assets/879fe87c-0368-4633-b2a9-6ea85b89d363" />
 
-## Bài thực hành
-TH03 – Ứng dụng quản lý công việc lưu SQLite cục bộ.
+- Giao diện chỉnh sửa công việc:
+<img width="338" height="116" alt="image" src="https://github.com/user-attachments/assets/66599a2e-d7fc-4478-ae19-8493daa371d2" />
